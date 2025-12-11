@@ -1,0 +1,7 @@
+.streamlit/*
+/venv/
+/venv/*
+venv/
+venv/*
+./venv/
+./venv/*
